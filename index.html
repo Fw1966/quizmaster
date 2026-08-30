@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="QuizMaster – die lokale Quiz- und Lernplattform">
+  <title>QuizMaster</title><link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Zum Inhalt</a>
+  <header class="topbar">
+    <button class="brand" data-nav="home" aria-label="Zur Startseite"><span class="brand-mark">Q</span><span>QuizMaster</span></button>
+    <div class="top-actions"><span id="streakBadge" class="streak" title="Lernserie">0 gelernt</span><button id="themeToggle" class="icon-button" aria-label="Farbschema wechseln">☀</button></div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript>QuizMaster benötigt JavaScript.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

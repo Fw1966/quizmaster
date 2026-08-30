@@ -1,0 +1,10 @@
+/** Übersetzt englische Datenbankfragen ins Deutsche und speichert Ergebnisse lokal zwischen. */
+export class TranslationService{
+  constructor(){this.endpoint='https://api.mymemory.translated.net/get';this.cache=this.readCache();this.separator=' ⟪QM-TRENNER⟫ '}
+  readCache(){try{return JSON.parse(localStorage.getItem('quizmaster.translations'))||{}}catch{return{}}}
+  saveCache(){const entries=Object.entries(this.cache).slice(-250);localStorage.setItem('quizmaster.translations',JSON.stringify(Object.fromEntries(entries)))}
+  key(text){let hash=5381;for(const char of text)hash=((hash<<5)+hash)^char.charCodeAt(0);return(hash>>>0).toString(36)}
+  async translateText(text){const key=this.key(text);if(this.cache[key])return this.cache[key];const url=new URL(this.endpoint);url.searchParams.set('q',text);url.searchParams.set('langpair','en|de');url.searchParams.set('mt','1');const response=await fetch(url);if(!response.ok)throw new Error('Übersetzungsdienst nicht erreichbar');const data=await response.json();if(!data.responseData?.translatedText)throw new Error('Keine Übersetzung erhalten');this.cache[key]=data.responseData.translatedText;this.saveCache();return this.cache[key]}
+  async translateQuestion(question){const parts=[question.frage,...question.antworten],bundle=parts.join(this.separator);try{let translated=[];if(new TextEncoder().encode(bundle).length<=490)translated=(await this.translateText(bundle)).split(this.separator);if(translated.length!==5)translated=await Promise.all(parts.map(text=>this.translateText(text)));return{...question,original:{frage:question.frage,antworten:[...question.antworten]},frage:translated[0],antworten:translated.slice(1),erklaerung:`„${translated[question.richtig+1]}“ ist die in der Open Trivia Database hinterlegte richtige Antwort. Die Antwort wurde gemeinsam mit der Frage automatisch ins Deutsche übersetzt.`,uebersetzt:true}}catch{return question}}
+  async translateQuestions(questions){const translated=[];for(let i=0;i<questions.length;i+=3)translated.push(...await Promise.all(questions.slice(i,i+3).map(question=>this.translateQuestion(question))));return translated}
+}

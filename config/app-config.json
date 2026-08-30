@@ -1,0 +1,9 @@
+{
+  "quizLength": 10,
+  "masteryStreak": 3,
+  "onlineProvider": "Open Trivia Database",
+  "onlineEndpoint": "https://opentdb.com",
+  "translationProvider": "MyMemory",
+  "translationLanguage": "de",
+  "explanationProvider": "German Wikipedia"
+}

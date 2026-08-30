@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "local-1",
+    "frage": "Welcher Planet ist der Sonne am nächsten?",
+    "antworten": [
+      "Merkur",
+      "Venus",
+      "Erde",
+      "Mars"
+    ],
+    "richtig": 0,
+    "erklaerung": "Merkur bewegt sich auf der innersten Umlaufbahn unseres Sonnensystems. Er ist deshalb der Sonne näher als die Venus.",
+    "schwierigkeit": "mittel",
+    "thema": "Allgemeinwissen",
+    "quelle": "NASA"
+  },
+  {
+    "id": "local-2",
+    "frage": "Wie viele Kontinente werden üblicherweise unterschieden?",
+    "antworten": [
+      "Sieben",
+      "Fünf",
+      "Sechs",
+      "Acht"
+    ],
+    "richtig": 0,
+    "erklaerung": "Im verbreiteten geografischen Modell werden Afrika, Antarktika, Asien, Europa, Nordamerika, Südamerika und Australien/Ozeanien als sieben Kontinente gezählt.",
+    "schwierigkeit": "mittel",
+    "thema": "Allgemeinwissen",
+    "quelle": "National Geographic"
+  },
+  {
+    "id": "local-3",
+    "frage": "Welches chemische Symbol hat Gold?",
+    "antworten": [
+      "Au",
+      "Ag",
+      "Fe",
+      "Gd"
+    ],
+    "richtig": 0,
+    "erklaerung": "Das Symbol Au leitet sich vom lateinischen Wort „aurum“ für Gold ab. Es bezeichnet das Element mit der Ordnungszahl 79.",
+    "schwierigkeit": "leicht",
+    "thema": "Allgemeinwissen",
+    "quelle": "IUPAC"
+  },
+  {
+    "id": "local-4",
+    "frage": "Wer schrieb „Faust“?",
+    "antworten": [
+      "Johann Wolfgang von Goethe",
+      "Friedrich Schiller",
+      "Thomas Mann",
+      "Franz Kafka"
+    ],
+    "richtig": 0,
+    "erklaerung": "Goethe arbeitete über viele Jahre an seinem Drama „Faust“. Der erste Teil erschien 1808.",
+    "schwierigkeit": "mittel",
+    "thema": "Allgemeinwissen",
+    "quelle": "Goethe-Museum"
+  },
+  {
+    "id": "local-5",
+    "frage": "Wie heißt die größte heiße Wüste der Erde?",
+    "antworten": [
+      "Sahara",
+      "Gobi",
+      "Kalahari",
+      "Atacama"
+    ],
+    "richtig": 0,
+    "erklaerung": "Die Sahara erstreckt sich über große Teile Nordafrikas. Unter den heißen Wüsten besitzt sie die größte Fläche.",
+    "schwierigkeit": "schwer",
+    "thema": "Allgemeinwissen",
+    "quelle": "Encyclopaedia Britannica"
+  },
+  {
+    "id": "local-6",
+    "frage": "Welche Sprache hat weltweit die meisten Muttersprachler?",
+    "antworten": [
+      "Mandarin-Chinesisch",
+      "Englisch",
+      "Spanisch",
+      "Hindi"
+    ],
+    "richtig": 0,
+    "erklaerung": "Mandarin-Chinesisch wird von mehr Menschen als Muttersprache gesprochen als jede andere Einzelsprache.",
+    "schwierigkeit": "leicht",
+    "thema": "Allgemeinwissen",
+    "quelle": "Ethnologue"
+  },
+  {
+    "id": "local-7",
+    "frage": "Welches Organ pumpt Blut durch den menschlichen Körper?",
+    "antworten": [
+      "Herz",
+      "Lunge",
+      "Leber",
+      "Niere"
+    ],
+    "richtig": 0,
+    "erklaerung": "Das Herz erzeugt durch seine rhythmischen Kontraktionen den Blutstrom. So versorgt der Kreislauf den Körper mit Sauerstoff und Nährstoffen.",
+    "schwierigkeit": "mittel",
+    "thema": "Allgemeinwissen",
+    "quelle": "Deutsche Herzstiftung"
+  },
+  {
+    "id": "local-8",
+    "frage": "Wie viele Seiten hat ein Würfel?",
+    "antworten": [
+      "Sechs",
+      "Vier",
+      "Acht",
+      "Zwölf"
+    ],
+    "richtig": 0,
+    "erklaerung": "Ein geometrischer Würfel wird von sechs kongruenten quadratischen Flächen begrenzt.",
+    "schwierigkeit": "mittel",
+    "thema": "Allgemeinwissen",
+    "quelle": "Spektrum Lexikon"
+  },
+  {
+    "id": "local-9",
+    "frage": "Welche Einheit misst elektrische Stromstärke?",
+    "antworten": [
+      "Ampere",
+      "Volt",
+      "Watt",
+      "Ohm"
+    ],
+    "richtig": 0,
+    "erklaerung": "Das Ampere ist die SI-Basiseinheit der elektrischen Stromstärke. Sein Einheitenzeichen ist A.",
+    "schwierigkeit": "leicht",
+    "thema": "Allgemeinwissen",
+    "quelle": "BIPM"
+  },
+  {
+    "id": "local-10",
+    "frage": "In welchem Land liegt die Stadt Kyoto?",
+    "antworten": [
+      "Japan",
+      "China",
+      "Südkorea",
+      "Thailand"
+    ],
+    "richtig": 0,
+    "erklaerung": "Kyoto liegt auf der japanischen Hauptinsel Honshū. Die Stadt war über viele Jahrhunderte Sitz des kaiserlichen Hofes.",
+    "schwierigkeit": "schwer",
+    "thema": "Allgemeinwissen",
+    "quelle": "Japan National Tourism Organization"
+  },
+  {
+    "id": "local-11",
+    "frage": "In welchem Jahr fiel die Berliner Mauer?",
+    "antworten": [
+      "1989",
+      "1987",
+      "1990",
+      "1991"
+    ],
+    "richtig": 0,
+    "erklaerung": "Am 9. November 1989 wurden die Grenzübergänge der Berliner Mauer geöffnet. Das Ereignis beschleunigte die deutsche Wiedervereinigung.",
+    "schwierigkeit": "mittel",
+    "thema": "Geschichte",
+    "quelle": "Bundeszentrale für politische Bildung"
+  },
+  {
+    "id": "local-12",
+    "frage": "Wer war der erste römische Kaiser?",
+    "antworten": [
+      "Augustus",
+      "Caesar",
+      "Nero",
+      "Trajan"
+    ],
+    "richtig": 0,
+    "erklaerung": "Octavian erhielt 27 v. Chr. den Ehrentitel Augustus. Damit begann die römische Kaiserzeit.",
+    "schwierigkeit": "leicht",
+    "thema": "Geschichte",
+    "quelle": "Encyclopaedia Britannica"
+  },
+  {
+    "id": "local-13",
+    "frage": "Welche antike Kultur errichtete Machu Picchu?",
+    "antworten": [
+      "Inka",
+      "Maya",
+      "Azteken",
+      "Olmeken"
+    ],
+    "richtig": 0,
+    "erklaerung": "Machu Picchu wurde im 15. Jahrhundert im Reich der Inka errichtet. Die Anlage liegt in den peruanischen Anden.",
+    "schwierigkeit": "mittel",
+    "thema": "Geschichte",
+    "quelle": "UNESCO"
+  },
+  {
+    "id": "local-14",
+    "frage": "Wann begann der Erste Weltkrieg?",
+    "antworten": [
+      "1914",
+      "1912",
+      "1916",
+      "1918"
+    ],
+    "richtig": 0,
+    "erklaerung": "Der Erste Weltkrieg begann im Sommer 1914 nach der Julikrise. Die Kriegserklärungen folgten auf das Attentat von Sarajevo.",
+    "schwierigkeit": "mittel",
+    "thema": "Geschichte",
+    "quelle": "Deutsches Historisches Museum"
+  },
+  {
+    "id": "local-15",
+    "frage": "Welche Erfindung wird Johannes Gutenberg zugeschrieben?",
+    "antworten": [
+      "Buchdruck mit beweglichen Lettern",
+      "Dampfmaschine",
+      "Kompass",
+      "Fernrohr"
+    ],
+    "richtig": 0,
+    "erklaerung": "Gutenberg entwickelte um 1450 in Europa ein praxistaugliches Drucksystem mit beweglichen Metalllettern. Dadurch konnten Bücher deutlich schneller vervielfältigt werden.",
+    "schwierigkeit": "schwer",
+    "thema": "Geschichte",
+    "quelle": "Gutenberg-Museum Mainz"
+  },
+  {
+    "id": "local-16",
+    "frage": "Wer führte die Reformation in Wittenberg maßgeblich an?",
+    "antworten": [
+      "Martin Luther",
+      "Thomas Müntzer",
+      "Jan Hus",
+      "Johannes Calvin"
+    ],
+    "richtig": 0,
+    "erklaerung": "Martin Luther veröffentlichte 1517 seine Thesen gegen den Ablasshandel. Von Wittenberg aus prägte er die deutsche Reformation entscheidend.",
+    "schwierigkeit": "mittel",
+    "thema": "Geschichte",
+    "quelle": "Stiftung Luthergedenkstätten"
+  },
+  {
+    "id": "local-17",
+    "frage": "Welche Stadt wurde 79 n. Chr. vom Vesuv verschüttet?",
+    "antworten": [
+      "Pompeji",
+      "Athen",
+      "Sparta",
+      "Karthago"
+    ],
+    "richtig": 0,
+    "erklaerung": "Der Ausbruch des Vesuvs begrub Pompeji unter Asche und vulkanischem Material. Dadurch blieben große Teile der römischen Stadt erhalten.",
+    "schwierigkeit": "mittel",
+    "thema": "Geschichte",
+    "quelle": "Parco Archeologico di Pompei"
+  },
+  {
+    "id": "local-18",
+    "frage": "Wie hieß die Epoche zwischen Antike und Neuzeit?",
+    "antworten": [
+      "Mittelalter",
+      "Renaissance",
+      "Aufklärung",
+      "Moderne"
+    ],
+    "richtig": 0,
+    "erklaerung": "Das Mittelalter bezeichnet in der europäischen Geschichte die Zeit zwischen dem Ende der Antike und dem Beginn der Neuzeit.",
+    "schwierigkeit": "leicht",
+    "thema": "Geschichte",
+    "quelle": "Deutsches Historisches Museum"
+  },
+  {
+    "id": "local-19",
+    "frage": "Welcher Seefahrer erreichte 1492 die Karibik?",
+    "antworten": [
+      "Christoph Kolumbus",
+      "Vasco da Gama",
+      "Ferdinand Magellan",
+      "James Cook"
+    ],
+    "richtig": 0,
+    "erklaerung": "Kolumbus überquerte 1492 im Auftrag der spanischen Krone den Atlantik und landete auf einer Insel der Bahamas.",
+    "schwierigkeit": "mittel",
+    "thema": "Geschichte",
+    "quelle": "Encyclopaedia Britannica"
+  },
+  {
+    "id": "local-20",
+    "frage": "Welche Revolution begann 1789?",
+    "antworten": [
+      "Französische Revolution",
+      "Amerikanische Revolution",
+      "Industrielle Revolution",
+      "Russische Revolution"
+    ],
+    "richtig": 0,
+    "erklaerung": "Die Französische Revolution begann 1789 mit einer Staats- und Finanzkrise sowie der Einberufung der Generalstände. Der Sturm auf die Bastille wurde zu ihrem Symbol.",
+    "schwierigkeit": "schwer",
+    "thema": "Geschichte",
+    "quelle": "Bundeszentrale für politische Bildung"
+  },
+  {
+    "id": "local-21",
+    "frage": "Wie heißt das deutsche Parlament auf Bundesebene?",
+    "antworten": [
+      "Bundestag",
+      "Bundesrat",
+      "Bundesversammlung",
+      "Landtag"
+    ],
+    "richtig": 0,
+    "erklaerung": "Der Deutsche Bundestag ist das vom Volk gewählte Parlament der Bundesrepublik. Er beschließt Bundesgesetze und kontrolliert die Bundesregierung.",
+    "schwierigkeit": "leicht",
+    "thema": "Politik",
+    "quelle": "Deutscher Bundestag"
+  },
+  {
+    "id": "local-22",
+    "frage": "Wie viele Gewalten umfasst die klassische Gewaltenteilung?",
+    "antworten": [
+      "Drei",
+      "Zwei",
+      "Vier",
+      "Fünf"
+    ],
+    "richtig": 0,
+    "erklaerung": "Die klassische Lehre unterscheidet Legislative, Exekutive und Judikative. Ihre Aufteilung soll staatliche Macht begrenzen und kontrollieren.",
+    "schwierigkeit": "mittel",
+    "thema": "Politik",
+    "quelle": "Bundeszentrale für politische Bildung"
+  },
+  {
+    "id": "local-23",
+    "frage": "Wer wählt in Deutschland den Bundeskanzler oder die Bundeskanzlerin?",
+    "antworten": [
+      "Bundestag",
+      "Bundesrat",
+      "Bundespräsident allein",
+      "Bundesverfassungsgericht"
+    ],
+    "richtig": 0,
+    "erklaerung": "Der Bundestag wählt den Bundeskanzler auf Vorschlag des Bundespräsidenten. Erforderlich ist die Mehrheit seiner Mitglieder.",
+    "schwierigkeit": "mittel",
+    "thema": "Politik",
+    "quelle": "Grundgesetz Art. 63"
+  },
+  {
+    "id": "local-24",
+    "frage": "Wie lange dauert eine reguläre Wahlperiode des Bundestags?",
+    "antworten": [
+      "Vier Jahre",
+      "Drei Jahre",
+      "Fünf Jahre",
+      "Sechs Jahre"
+    ],
+    "richtig": 0,
+    "erklaerung": "Der Bundestag wird grundsätzlich für vier Jahre gewählt. Die Wahlperiode endet mit dem Zusammentritt eines neuen Bundestages.",
+    "schwierigkeit": "leicht",
+    "thema": "Politik",
+    "quelle": "Grundgesetz Art. 39"
+  },
+  {
+    "id": "local-25",
+    "frage": "Wo hat das Europäische Parlament seinen offiziellen Sitz?",
+    "antworten": [
+      "Straßburg",
+      "Brüssel",
+      "Luxemburg",
+      "Den Haag"
+    ],
+    "richtig": 0,
+    "erklaerung": "Straßburg ist der offizielle Sitz des Europäischen Parlaments und Ort der monatlichen Plenartagungen. Weitere Arbeitsorte befinden sich in Brüssel und Luxemburg.",
+    "schwierigkeit": "schwer",
+    "thema": "Politik",
+    "quelle": "Europäisches Parlament"
+  },
+  {
+    "id": "local-26",
+    "frage": "Was schützt Artikel 5 des Grundgesetzes unter anderem?",
+    "antworten": [
+      "Meinungsfreiheit",
+      "Eigentum",
+      "Ehe",
+      "Asylrecht"
+    ],
+    "richtig": 0,
+    "erklaerung": "Artikel 5 schützt insbesondere Meinungs-, Informations-, Presse-, Rundfunk- und Filmfreiheit. Diese Rechte bilden eine Grundlage demokratischer Öffentlichkeit.",
+    "schwierigkeit": "mittel",
+    "thema": "Politik",
+    "quelle": "Grundgesetz Art. 5"
+  },
+  {
+    "id": "local-27",
+    "frage": "Welches Organ vertritt die deutschen Länder auf Bundesebene?",
+    "antworten": [
+      "Bundesrat",
+      "Bundestag",
+      "Bundeskabinett",
+      "Bundesversammlung"
+    ],
+    "richtig": 0,
+    "erklaerung": "Im Bundesrat wirken die Länder durch Mitglieder ihrer Regierungen an Gesetzgebung und Verwaltung des Bundes mit.",
+    "schwierigkeit": "leicht",
+    "thema": "Politik",
+    "quelle": "Bundesrat"
+  },
+  {
+    "id": "local-28",
+    "frage": "Wie nennt man eine direkte Abstimmung der Bürger über eine Sachfrage?",
+    "antworten": [
+      "Referendum",
+      "Koalition",
+      "Mandat",
+      "Petition"
+    ],
+    "richtig": 0,
+    "erklaerung": "Bei einem Referendum entscheiden Stimmberechtigte unmittelbar über eine politische Sachfrage. Es ist ein Instrument direkter Demokratie.",
+    "schwierigkeit": "mittel",
+    "thema": "Politik",
+    "quelle": "Bundeszentrale für politische Bildung"
+  },
+  {
+    "id": "local-29",
+    "frage": "Welche Institution prüft in Deutschland Gesetze am Maßstab des Grundgesetzes?",
+    "antworten": [
+      "Bundesverfassungsgericht",
+      "Bundesgerichtshof",
+      "Bundesrechnungshof",
+      "Bundesrat"
+    ],
+    "richtig": 0,
+    "erklaerung": "Das Bundesverfassungsgericht entscheidet über die Vereinbarkeit staatlichen Handelns mit dem Grundgesetz. Es kann verfassungswidrige Gesetze für nichtig erklären.",
+    "schwierigkeit": "mittel",
+    "thema": "Politik",
+    "quelle": "Bundesverfassungsgericht"
+  },
+  {
+    "id": "local-30",
+    "frage": "Was bezeichnet eine Koalition?",
+    "antworten": [
+      "Bündnis mehrerer Parteien",
+      "Auflösung eines Parlaments",
+      "Gerichtliche Entscheidung",
+      "Volksabstimmung"
+    ],
+    "richtig": 0,
+    "erklaerung": "Eine Koalition ist ein Bündnis von Parteien zur gemeinsamen Regierungsbildung oder politischen Zusammenarbeit. Sie vereinbart meist ein gemeinsames Programm.",
+    "schwierigkeit": "schwer",
+    "thema": "Politik",
+    "quelle": "Bundeszentrale für politische Bildung"
+  },
+  {
+    "id": "local-31",
+    "frage": "Welcher ist der längste Fluss Europas?",
+    "antworten": [
+      "Wolga",
+      "Donau",
+      "Rhein",
+      "Dnjepr"
+    ],
+    "richtig": 0,
+    "erklaerung": "Die Wolga fließt über rund 3.500 Kilometer durch Russland zum Kaspischen Meer. Damit ist sie Europas längster Fluss.",
+    "schwierigkeit": "mittel",
+    "thema": "Geographie",
+    "quelle": "Encyclopaedia Britannica"
+  },
+  {
+    "id": "local-32",
+    "frage": "Was ist die Hauptstadt Kanadas?",
+    "antworten": [
+      "Ottawa",
+      "Toronto",
+      "Vancouver",
+      "Montreal"
+    ],
+    "richtig": 0,
+    "erklaerung": "Ottawa ist seit 1857 Hauptstadt Kanadas. Die Stadt liegt in der Provinz Ontario am Ottawa River.",
+    "schwierigkeit": "mittel",
+    "thema": "Geographie",
+    "quelle": "Government of Canada"
+  },
+  {
+    "id": "local-33",
+    "frage": "Auf welchem Kontinent liegt die Atacama-Wüste?",
+    "antworten": [
+      "Südamerika",
+      "Afrika",
+      "Asien",
+      "Australien"
+    ],
+    "richtig": 0,
+    "erklaerung": "Die Atacama liegt hauptsächlich im Norden Chiles an der Pazifikküste Südamerikas. Sie zählt zu den trockensten Regionen der Erde.",
+    "schwierigkeit": "leicht",
+    "thema": "Geographie",
+    "quelle": "Encyclopaedia Britannica"
+  },
+  {
+    "id": "local-34",
+    "frage": "Welches Gebirge trennt Europa und Asien traditionell?",
+    "antworten": [
+      "Ural",
+      "Alpen",
+      "Anden",
+      "Karpaten"
+    ],
+    "richtig": 0,
+    "erklaerung": "Der Ural gilt in der gebräuchlichen geografischen Abgrenzung als Teil der Grenze zwischen Europa und Asien.",
+    "schwierigkeit": "mittel",
+    "thema": "Geographie",
+    "quelle": "National Geographic"
+  },
+  {
+    "id": "local-35",
+    "frage": "Welches Land hat die größte Fläche?",
+    "antworten": [
+      "Russland",
+      "Kanada",
+      "China",
+      "USA"
+    ],
+    "richtig": 0,
+    "erklaerung": "Russland umfasst mehr als 17 Millionen Quadratkilometer. Damit ist es flächenmäßig der größte Staat der Erde.",
+    "schwierigkeit": "schwer",
+    "thema": "Geographie",
+    "quelle": "United Nations Statistics Division"
+  },
+  {
+    "id": "local-36",
+    "frage": "Wie heißt die Hauptstadt Australiens?",
+    "antworten": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Perth"
+    ],
+    "richtig": 0,
+    "erklaerung": "Canberra wurde als Kompromiss zwischen Sydney und Melbourne zur Hauptstadt Australiens bestimmt.",
+    "schwierigkeit": "leicht",
+    "thema": "Geographie",
+    "quelle": "Australian Government"
+  },
+  {
+    "id": "local-37",
+    "frage": "Welcher Ozean liegt zwischen Afrika und Australien?",
+    "antworten": [
+      "Indischer Ozean",
+      "Atlantischer Ozean",
+      "Pazifischer Ozean",
+      "Arktischer Ozean"
+    ],
+    "richtig": 0,
+    "erklaerung": "Der Indische Ozean wird im Westen von Afrika und im Osten unter anderem von Australien begrenzt.",
+    "schwierigkeit": "mittel",
+    "thema": "Geographie",
+    "quelle": "International Hydrographic Organization"
+  },
+  {
+    "id": "local-38",
+    "frage": "In welches Meer mündet der Nil?",
+    "antworten": [
+      "Mittelmeer",
+      "Rotes Meer",
+      "Schwarzes Meer",
+      "Arabisches Meer"
+    ],
+    "richtig": 0,
+    "erklaerung": "Der Nil durchfließt Nordostafrika und bildet vor seiner Mündung ins Mittelmeer ein großes Delta.",
+    "schwierigkeit": "mittel",
+    "thema": "Geographie",
+    "quelle": "Encyclopaedia Britannica"
+  },
+  {
+    "id": "local-39",
+    "frage": "Welcher Staat ist vollständig von Südafrika umgeben?",
+    "antworten": [
+      "Lesotho",
+      "Eswatini",
+      "Botswana",
+      "Namibia"
+    ],
+    "richtig": 0,
+    "erklaerung": "Lesotho ist eine Enklave und wird auf allen Seiten vom Staatsgebiet Südafrikas umschlossen.",
+    "schwierigkeit": "leicht",
+    "thema": "Geographie",
+    "quelle": "United Nations"
+  },
+  {
+    "id": "local-40",
+    "frage": "Wie heißt der höchste Berg der Erde über dem Meeresspiegel?",
+    "antworten": [
+      "Mount Everest",
+      "K2",
+      "Kangchendzönga",
+      "Lhotse"
+    ],
+    "richtig": 0,
+    "erklaerung": "Der Mount Everest erreicht nach gemeinsamer Neuvermessung Nepals und Chinas 8.848,86 Meter. Er ist damit der höchste Berg über dem Meeresspiegel.",
+    "schwierigkeit": "schwer",
+    "thema": "Geographie",
+    "quelle": "Nepal Department of Survey"
+  },
+  {
+    "id": "local-41",
+    "frage": "Welches Gas nehmen Pflanzen überwiegend für die Fotosynthese auf?",
+    "antworten": [
+      "Kohlenstoffdioxid",
+      "Sauerstoff",
+      "Stickstoff",
+      "Wasserstoff"
+    ],
+    "richtig": 0,
+    "erklaerung": "Pflanzen binden bei der Fotosynthese Kohlenstoffdioxid und Wasser zu energiereichen Stoffen. Dabei entsteht Sauerstoff als Nebenprodukt.",
+    "schwierigkeit": "mittel",
+    "thema": "Naturwissenschaft",
+    "quelle": "Max-Planck-Gesellschaft"
+  },
+  {
+    "id": "local-42",
+    "frage": "Wie viele Chromosomen besitzt eine menschliche Körperzelle normalerweise?",
+    "antworten": [
+      "46",
+      "23",
+      "44",
+      "48"
+    ],
+    "richtig": 0,
+    "erklaerung": "Menschliche Körperzellen enthalten gewöhnlich 23 Chromosomenpaare und damit 46 Chromosomen. Keimzellen enthalten dagegen 23.",
+    "schwierigkeit": "leicht",
+    "thema": "Naturwissenschaft",
+    "quelle": "National Human Genome Research Institute"
+  },
+  {
+    "id": "local-43",
+    "frage": "Was ist H₂O?",
+    "antworten": [
+      "Wasser",
+      "Wasserstoffperoxid",
+      "Sauerstoff",
+      "Salz"
+    ],
+    "richtig": 0,
+    "erklaerung": "Ein Wassermolekül besteht aus zwei Wasserstoffatomen und einem Sauerstoffatom. Daher lautet seine Summenformel H₂O.",
+    "schwierigkeit": "mittel",
+    "thema": "Naturwissenschaft",
+    "quelle": "IUPAC"
+  },
+  {
+    "id": "local-44",
+    "frage": "Welche Kraft hält Planeten auf ihren Umlaufbahnen?",
+    "antworten": [
+      "Gravitation",
+      "Magnetismus",
+      "Reibung",
+      "Auftrieb"
+    ],
+    "richtig": 0,
+    "erklaerung": "Die Gravitation zieht Planeten zur Sonne, während ihre Bewegung sie seitlich weiterträgt. Zusammen ergibt sich eine Umlaufbahn.",
+    "schwierigkeit": "mittel",
+    "thema": "Naturwissenschaft",
+    "quelle": "NASA"
+  },
+  {
+    "id": "local-45",
+    "frage": "Welcher Teil der Zelle enthält meist die Erbinformation?",
+    "antworten": [
+      "Zellkern",
+      "Ribosom",
+      "Zellwand",
+      "Golgi-Apparat"
+    ],
+    "richtig": 0,
+    "erklaerung": "Bei eukaryotischen Zellen liegt der größte Teil der DNA im Zellkern. Dort ist sie in Chromosomen organisiert.",
+    "schwierigkeit": "schwer",
+    "thema": "Naturwissenschaft",
+    "quelle": "Nature Education"
+  },
+  {
+    "id": "local-46",
+    "frage": "Welche Einheit wird für Frequenz verwendet?",
+    "antworten": [
+      "Hertz",
+      "Joule",
+      "Newton",
+      "Pascal"
+    ],
+    "richtig": 0,
+    "erklaerung": "Ein Hertz entspricht einem periodischen Vorgang pro Sekunde. Die Einheit ist nach Heinrich Hertz benannt.",
+    "schwierigkeit": "mittel",
+    "thema": "Naturwissenschaft",
+    "quelle": "BIPM"
+  },
+  {
+    "id": "local-47",
+    "frage": "Bei welcher Temperatur gefriert reines Wasser bei Normaldruck?",
+    "antworten": [
+      "0 °C",
+      "-10 °C",
+      "10 °C",
+      "100 °C"
+    ],
+    "richtig": 0,
+    "erklaerung": "Bei normalem Luftdruck liegt der Gefrierpunkt reinen Wassers bei 0 Grad Celsius. Gelöste Stoffe können ihn verändern.",
+    "schwierigkeit": "mittel",
+    "thema": "Naturwissenschaft",
+    "quelle": "Physikalisch-Technische Bundesanstalt"
+  },
+  {
+    "id": "local-48",
+    "frage": "Welche Blutkörperchen transportieren hauptsächlich Sauerstoff?",
+    "antworten": [
+      "Rote Blutkörperchen",
+      "Weiße Blutkörperchen",
+      "Blutplättchen",
+      "Lymphozyten"
+    ],
+    "richtig": 0,
+    "erklaerung": "Rote Blutkörperchen enthalten Hämoglobin, das Sauerstoff bindet. Sie transportieren ihn von der Lunge ins Gewebe.",
+    "schwierigkeit": "leicht",
+    "thema": "Naturwissenschaft",
+    "quelle": "Bundeszentrale für gesundheitliche Aufklärung"
+  },
+  {
+    "id": "local-49",
+    "frage": "Was misst die Richterskala traditionell?",
+    "antworten": [
+      "Erdbebenmagnitude",
+      "Windgeschwindigkeit",
+      "Luftdruck",
+      "Temperatur"
+    ],
+    "richtig": 0,
+    "erklaerung": "Die Richterskala beschreibt die Magnitude eines Erdbebens anhand seismischer Messungen. Heute werden häufig modernere Magnitudenskalen verwendet.",
+    "schwierigkeit": "mittel",
+    "thema": "Naturwissenschaft",
+    "quelle": "US Geological Survey"
+  },
+  {
+    "id": "local-50",
+    "frage": "Welches Metall ist bei Raumtemperatur flüssig?",
+    "antworten": [
+      "Quecksilber",
+      "Eisen",
+      "Aluminium",
+      "Kupfer"
+    ],
+    "richtig": 0,
+    "erklaerung": "Quecksilber besitzt einen Schmelzpunkt von etwa minus 39 Grad Celsius. Deshalb ist es bei üblicher Raumtemperatur flüssig.",
+    "schwierigkeit": "schwer",
+    "thema": "Naturwissenschaft",
+    "quelle": "Royal Society of Chemistry"
+  },
+  {
+    "id": "local-51",
+    "frage": "Wofür steht die Abkürzung CPU?",
+    "antworten": [
+      "Central Processing Unit",
+      "Computer Personal Utility",
+      "Central Program Upload",
+      "Core Processing User"
+    ],
+    "richtig": 0,
+    "erklaerung": "CPU bedeutet Central Processing Unit. Sie führt Programmbefehle aus und verarbeitet Daten eines Computers.",
+    "schwierigkeit": "leicht",
+    "thema": "Technik",
+    "quelle": "IEEE"
+  },
+  {
+    "id": "local-52",
+    "frage": "Welches Protokoll dient der verschlüsselten Übertragung von Webseiten?",
+    "antworten": [
+      "HTTPS",
+      "FTP",
+      "SMTP",
+      "HTTP ohne TLS"
+    ],
+    "richtig": 0,
+    "erklaerung": "HTTPS verbindet HTTP mit einer Transportverschlüsselung, heute üblicherweise TLS. Dadurch werden Daten auf dem Übertragungsweg geschützt.",
+    "schwierigkeit": "mittel",
+    "thema": "Technik",
+    "quelle": "IETF"
+  },
+  {
+    "id": "local-53",
+    "frage": "Wer gilt als Erfinder des World Wide Web?",
+    "antworten": [
+      "Tim Berners-Lee",
+      "Alan Turing",
+      "Bill Gates",
+      "Steve Wozniak"
+    ],
+    "richtig": 0,
+    "erklaerung": "Tim Berners-Lee entwickelte am CERN die Grundideen von URL, HTTP und HTML. 1989 legte er seinen Vorschlag für das World Wide Web vor.",
+    "schwierigkeit": "mittel",
+    "thema": "Technik",
+    "quelle": "CERN"
+  },
+  {
+    "id": "local-54",
+    "frage": "Welche Zahlendarstellung nutzt ein Computer grundlegend?",
+    "antworten": [
+      "Binärsystem",
+      "Dezimalsystem",
+      "Duodezimalsystem",
+      "Römische Zahlen"
+    ],
+    "richtig": 0,
+    "erklaerung": "Digitale Schaltungen unterscheiden zuverlässig zwei Zustände. Diese werden im Binärsystem als 0 und 1 dargestellt.",
+    "schwierigkeit": "leicht",
+    "thema": "Technik",
+    "quelle": "IEEE Computer Society"
+  },
+  {
+    "id": "local-55",
+    "frage": "Was speichert ein Solid-State-Drive ohne bewegliche Teile?",
+    "antworten": [
+      "Daten in Flash-Speicher",
+      "Daten auf Magnetband",
+      "Daten auf Lochkarten",
+      "Daten auf Film"
+    ],
+    "richtig": 0,
+    "erklaerung": "SSDs speichern Daten in nichtflüchtigen Flash-Speicherzellen. Anders als Festplatten benötigen sie keine rotierenden Scheiben.",
+    "schwierigkeit": "schwer",
+    "thema": "Technik",
+    "quelle": "JEDEC"
+  },
+  {
+    "id": "local-56",
+    "frage": "Wofür steht WLAN?",
+    "antworten": [
+      "Wireless Local Area Network",
+      "Wide Linked Access Node",
+      "Web Local Analog Network",
+      "Wireless Long Area Navigation"
+    ],
+    "richtig": 0,
+    "erklaerung": "WLAN bezeichnet ein drahtloses lokales Netzwerk. Geräte übertragen Daten dabei per Funk statt über Netzwerkkabel.",
+    "schwierigkeit": "mittel",
+    "thema": "Technik",
+    "quelle": "IEEE 802.11"
+  },
+  {
+    "id": "local-57",
+    "frage": "Welche Einheit gibt elektrische Leistung an?",
+    "antworten": [
+      "Watt",
+      "Volt",
+      "Ampere",
+      "Ohm"
+    ],
+    "richtig": 0,
+    "erklaerung": "Das Watt ist die SI-Einheit der Leistung. Ein Watt entspricht einem Joule Energie pro Sekunde.",
+    "schwierigkeit": "leicht",
+    "thema": "Technik",
+    "quelle": "BIPM"
+  },
+  {
+    "id": "local-58",
+    "frage": "Was ist ein Algorithmus?",
+    "antworten": [
+      "Eindeutige Folge von Verarbeitungsschritten",
+      "Ein physisches Computerbauteil",
+      "Eine Netzwerkbuchse",
+      "Ein Dateiformat"
+    ],
+    "richtig": 0,
+    "erklaerung": "Ein Algorithmus beschreibt eine endliche, eindeutige Vorgehensweise zur Lösung eines Problems. Programme setzen solche Abläufe in ausführbaren Code um.",
+    "schwierigkeit": "mittel",
+    "thema": "Technik",
+    "quelle": "Gesellschaft für Informatik"
+  },
+  {
+    "id": "local-59",
+    "frage": "Welche Technik erstellt dreidimensionale Objekte schichtweise?",
+    "antworten": [
+      "3D-Druck",
+      "Laserdruck",
+      "Offsetdruck",
+      "Siebdruck"
+    ],
+    "richtig": 0,
+    "erklaerung": "Beim 3D-Druck wird ein Objekt anhand digitaler Modelldaten Schicht für Schicht aufgebaut. Das Verfahren heißt auch additive Fertigung.",
+    "schwierigkeit": "mittel",
+    "thema": "Technik",
+    "quelle": "VDI"
+  },
+  {
+    "id": "local-60",
+    "frage": "Was schützt eine Firewall hauptsächlich?",
+    "antworten": [
+      "Netzwerke durch kontrollierten Datenverkehr",
+      "Bildschirme vor Kratzern",
+      "Akkus vor Überladung",
+      "Dateien vor Stromausfall"
+    ],
+    "richtig": 0,
+    "erklaerung": "Eine Firewall überwacht Netzwerkverbindungen anhand festgelegter Regeln. Sie kann unerwünschten Datenverkehr blockieren.",
+    "schwierigkeit": "schwer",
+    "thema": "Technik",
+    "quelle": "BSI"
+  },
+  {
+    "id": "local-61",
+    "frage": "Wie viel ist 12 × 8?",
+    "antworten": [
+      "96",
+      "86",
+      "108",
+      "88"
+    ],
+    "richtig": 0,
+    "erklaerung": "Zwölf Gruppen mit jeweils acht Elementen ergeben 96. Die Multiplikation 12 mal 8 hat daher das Ergebnis 96.",
+    "schwierigkeit": "mittel",
+    "thema": "Mathematik",
+    "quelle": "Grundrechenarten"
+  },
+  {
+    "id": "local-62",
+    "frage": "Wie heißt ein Dreieck mit drei gleich langen Seiten?",
+    "antworten": [
+      "Gleichseitiges Dreieck",
+      "Rechtwinkliges Dreieck",
+      "Gleichschenkliges Dreieck",
+      "Stumpfwinkliges Dreieck"
+    ],
+    "richtig": 0,
+    "erklaerung": "Bei einem gleichseitigen Dreieck sind alle drei Seiten gleich lang. Daher sind auch alle Innenwinkel jeweils 60 Grad groß.",
+    "schwierigkeit": "mittel",
+    "thema": "Mathematik",
+    "quelle": "Mathematik-Lexikon"
+  },
+  {
+    "id": "local-63",
+    "frage": "Was ist die Quadratwurzel von 144?",
+    "antworten": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "richtig": 0,
+    "erklaerung": "Zwölf mit sich selbst multipliziert ergibt 144. Deshalb ist die positive Quadratwurzel von 144 gleich 12.",
+    "schwierigkeit": "leicht",
+    "thema": "Mathematik",
+    "quelle": "Grundrechenarten"
+  },
+  {
+    "id": "local-64",
+    "frage": "Wie groß ist die Winkelsumme eines Dreiecks in der Ebene?",
+    "antworten": [
+      "180 Grad",
+      "90 Grad",
+      "270 Grad",
+      "360 Grad"
+    ],
+    "richtig": 0,
+    "erklaerung": "In der euklidischen Geometrie addieren sich die drei Innenwinkel eines Dreiecks zu 180 Grad.",
+    "schwierigkeit": "mittel",
+    "thema": "Mathematik",
+    "quelle": "Mathematik-Lexikon"
+  },
+  {
+    "id": "local-65",
+    "frage": "Welche Zahl ist eine Primzahl?",
+    "antworten": [
+      "29",
+      "21",
+      "27",
+      "33"
+    ],
+    "richtig": 0,
+    "erklaerung": "29 ist nur durch 1 und 29 ohne Rest teilbar. Damit erfüllt sie die Definition einer Primzahl.",
+    "schwierigkeit": "schwer",
+    "thema": "Mathematik",
+    "quelle": "OEIS"
+  },
+  {
+    "id": "local-66",
+    "frage": "Wie viel sind 15 Prozent von 200?",
+    "antworten": [
+      "30",
+      "15",
+      "20",
+      "40"
+    ],
+    "richtig": 0,
+    "erklaerung": "15 Prozent entsprechen dem Faktor 0,15. Multipliziert mit 200 ergibt das 30.",
+    "schwierigkeit": "leicht",
+    "thema": "Mathematik",
+    "quelle": "Grundrechenarten"
+  },
+  {
+    "id": "local-67",
+    "frage": "Wie lautet der Umfang eines Kreises mit Radius r?",
+    "antworten": [
+      "2 · π · r",
+      "π · r²",
+      "r²",
+      "4 · r"
+    ],
+    "richtig": 0,
+    "erklaerung": "Der Kreisumfang ist das Produkt aus dem Durchmesser und π. Da der Durchmesser 2r beträgt, lautet die Formel 2πr.",
+    "schwierigkeit": "mittel",
+    "thema": "Mathematik",
+    "quelle": "Mathematik-Lexikon"
+  },
+  {
+    "id": "local-68",
+    "frage": "Was ergibt 2⁵?",
+    "antworten": [
+      "32",
+      "10",
+      "16",
+      "25"
+    ],
+    "richtig": 0,
+    "erklaerung": "Die Potenz 2⁵ bedeutet 2·2·2·2·2. Dieses Produkt ist 32.",
+    "schwierigkeit": "mittel",
+    "thema": "Mathematik",
+    "quelle": "Grundrechenarten"
+  },
+  {
+    "id": "local-69",
+    "frage": "Welche Dezimalzahl entspricht dem Bruch 3/4?",
+    "antworten": [
+      "0,75",
+      "0,25",
+      "0,5",
+      "0,8"
+    ],
+    "richtig": 0,
+    "erklaerung": "Drei geteilt durch vier ergibt 0,75. Der Bruch entspricht außerdem 75 Prozent.",
+    "schwierigkeit": "leicht",
+    "thema": "Mathematik",
+    "quelle": "Grundrechenarten"
+  },
+  {
+    "id": "local-70",
+    "frage": "Wie heißt die längste Seite im rechtwinkligen Dreieck?",
+    "antworten": [
+      "Hypotenuse",
+      "Kathete",
+      "Sekante",
+      "Tangente"
+    ],
+    "richtig": 0,
+    "erklaerung": "Die Hypotenuse liegt dem rechten Winkel gegenüber. Nach dem Satz des Pythagoras ist sie die längste Seite.",
+    "schwierigkeit": "schwer",
+    "thema": "Mathematik",
+    "quelle": "Mathematik-Lexikon"
+  },
+  {
+    "id": "local-71",
+    "frage": "Wie viele Spieler hat eine Fußballmannschaft regulär zu Spielbeginn auf dem Feld?",
+    "antworten": [
+      "Elf",
+      "Neun",
+      "Zehn",
+      "Zwölf"
+    ],
+    "richtig": 0,
+    "erklaerung": "Nach den Fußballregeln besteht eine Mannschaft aus höchstens elf Spielern auf dem Feld. Einer davon ist der Torwart.",
+    "schwierigkeit": "mittel",
+    "thema": "Sport",
+    "quelle": "IFAB Laws of the Game"
+  },
+  {
+    "id": "local-72",
+    "frage": "Wie lang ist ein Marathon offiziell?",
+    "antworten": [
+      "42,195 km",
+      "40 km",
+      "41,5 km",
+      "45 km"
+    ],
+    "richtig": 0,
+    "erklaerung": "Die offizielle Marathondistanz beträgt 42,195 Kilometer. Diese Länge wurde 1921 international festgelegt.",
+    "schwierigkeit": "leicht",
+    "thema": "Sport",
+    "quelle": "World Athletics"
+  },
+  {
+    "id": "local-73",
+    "frage": "In welcher Sportart gibt es einen Slam Dunk?",
+    "antworten": [
+      "Basketball",
+      "Volleyball",
+      "Handball",
+      "Tennis"
+    ],
+    "richtig": 0,
+    "erklaerung": "Beim Slam Dunk wird der Basketball kraftvoll von oben durch den Korb gespielt. Es ist eine typische Wurftechnik des Basketballs.",
+    "schwierigkeit": "mittel",
+    "thema": "Sport",
+    "quelle": "FIBA"
+  },
+  {
+    "id": "local-74",
+    "frage": "Wie viele Ringe zeigt das olympische Symbol?",
+    "antworten": [
+      "Fünf",
+      "Vier",
+      "Sechs",
+      "Sieben"
+    ],
+    "richtig": 0,
+    "erklaerung": "Das olympische Symbol besteht aus fünf ineinander verschlungenen Ringen. Sie stehen für die weltweite olympische Bewegung.",
+    "schwierigkeit": "mittel",
+    "thema": "Sport",
+    "quelle": "International Olympic Committee"
+  },
+  {
+    "id": "local-75",
+    "frage": "Wie viele Punkte zählt ein Touchdown im American Football?",
+    "antworten": [
+      "Sechs",
+      "Drei",
+      "Fünf",
+      "Sieben"
+    ],
+    "richtig": 0,
+    "erklaerung": "Ein Touchdown bringt nach den Footballregeln sechs Punkte. Anschließend kann das Team Zusatzpunkte erzielen.",
+    "schwierigkeit": "schwer",
+    "thema": "Sport",
+    "quelle": "NFL Rulebook"
+  },
+  {
+    "id": "local-76",
+    "frage": "Auf welchem Belag wird Wimbledon gespielt?",
+    "antworten": [
+      "Rasen",
+      "Sand",
+      "Hartplatz",
+      "Kunstrasen"
+    ],
+    "richtig": 0,
+    "erklaerung": "Die Wimbledon Championships werden traditionell auf Rasenplätzen ausgetragen. Sie sind das einzige Grand-Slam-Turnier auf diesem Belag.",
+    "schwierigkeit": "mittel",
+    "thema": "Sport",
+    "quelle": "Wimbledon"
+  },
+  {
+    "id": "local-77",
+    "frage": "Welche Farbe trägt das Trikot des Führenden der Tour de France?",
+    "antworten": [
+      "Gelb",
+      "Rot",
+      "Grün",
+      "Blau"
+    ],
+    "richtig": 0,
+    "erklaerung": "Der Gesamtführende der Tour de France trägt das Gelbe Trikot, das „Maillot Jaune“. Grundlage ist die niedrigste Gesamtzeit.",
+    "schwierigkeit": "mittel",
+    "thema": "Sport",
+    "quelle": "Tour de France"
+  },
+  {
+    "id": "local-78",
+    "frage": "Wie viele Bahnen hat ein olympisches Schwimmbecken üblicherweise?",
+    "antworten": [
+      "Zehn",
+      "Sechs",
+      "Acht",
+      "Zwölf"
+    ],
+    "richtig": 0,
+    "erklaerung": "Ein Becken nach World-Aquatics-Standard besitzt zehn Bahnen. Bei großen Wettkämpfen werden meist die mittleren acht genutzt.",
+    "schwierigkeit": "leicht",
+    "thema": "Sport",
+    "quelle": "World Aquatics"
+  },
+  {
+    "id": "local-79",
+    "frage": "Was bedeutet ein Birdie im Golf?",
+    "antworten": [
+      "Ein Schlag unter Par",
+      "Ein Schlag über Par",
+      "Zwei Schläge unter Par",
+      "Genau Par"
+    ],
+    "richtig": 0,
+    "erklaerung": "Ein Birdie bedeutet, dass ein Loch mit einem Schlag weniger als der festgelegten Par-Zahl gespielt wurde.",
+    "schwierigkeit": "mittel",
+    "thema": "Sport",
+    "quelle": "R&A Rules of Golf"
+  },
+  {
+    "id": "local-80",
+    "frage": "Wie lange dauert ein reguläres Handballspiel der Erwachsenen?",
+    "antworten": [
+      "60 Minuten",
+      "40 Minuten",
+      "80 Minuten",
+      "90 Minuten"
+    ],
+    "richtig": 0,
+    "erklaerung": "Ein reguläres Spiel besteht aus zwei Halbzeiten zu je 30 Minuten. Die Gesamtspielzeit beträgt damit 60 Minuten.",
+    "schwierigkeit": "schwer",
+    "thema": "Sport",
+    "quelle": "International Handball Federation"
+  },
+  {
+    "id": "local-81",
+    "frage": "Wie viele Tasten hat ein modernes Standardklavier?",
+    "antworten": [
+      "88",
+      "76",
+      "80",
+      "96"
+    ],
+    "richtig": 0,
+    "erklaerung": "Ein modernes Klavier besitzt üblicherweise 88 Tasten, davon 52 weiße und 36 schwarze. Der Tonumfang reicht über mehr als sieben Oktaven.",
+    "schwierigkeit": "leicht",
+    "thema": "Musik",
+    "quelle": "Steinway & Sons"
+  },
+  {
+    "id": "local-82",
+    "frage": "Wer komponierte die 9. Sinfonie mit der „Ode an die Freude“?",
+    "antworten": [
+      "Ludwig van Beethoven",
+      "Wolfgang Amadeus Mozart",
+      "Johann Sebastian Bach",
+      "Joseph Haydn"
+    ],
+    "richtig": 0,
+    "erklaerung": "Beethoven vollendete seine 9. Sinfonie 1824. Im Finale vertonte er Schillers „Ode an die Freude“.",
+    "schwierigkeit": "mittel",
+    "thema": "Musik",
+    "quelle": "Beethoven-Haus Bonn"
+  },
+  {
+    "id": "local-83",
+    "frage": "Zu welcher Instrumentenfamilie gehört die Violine?",
+    "antworten": [
+      "Streichinstrumente",
+      "Holzblasinstrumente",
+      "Blechblasinstrumente",
+      "Schlaginstrumente"
+    ],
+    "richtig": 0,
+    "erklaerung": "Die Violine erzeugt ihren Ton meist durch das Streichen der Saiten mit einem Bogen. Deshalb gehört sie zu den Streichinstrumenten.",
+    "schwierigkeit": "mittel",
+    "thema": "Musik",
+    "quelle": "Musikinstrumenten-Museum Berlin"
+  },
+  {
+    "id": "local-84",
+    "frage": "Wie heißt das Zeichen für die Tonhöhe am Anfang eines Notensystems?",
+    "antworten": [
+      "Notenschlüssel",
+      "Taktstrich",
+      "Fermate",
+      "Wiederholungszeichen"
+    ],
+    "richtig": 0,
+    "erklaerung": "Ein Notenschlüssel legt fest, welchen Tonhöhen die Linien und Zwischenräume entsprechen. Häufig ist der Violinschlüssel.",
+    "schwierigkeit": "leicht",
+    "thema": "Musik",
+    "quelle": "Encyclopaedia Britannica"
+  },
+  {
+    "id": "local-85",
+    "frage": "Was bedeutet „forte“ in der Musik?",
+    "antworten": [
+      "Laut",
+      "Leise",
+      "Langsam",
+      "Schnell"
+    ],
+    "richtig": 0,
+    "erklaerung": "Die italienische Vortragsbezeichnung forte weist auf eine laute Dynamik hin. In Noten wird sie meist mit f abgekürzt.",
+    "schwierigkeit": "schwer",
+    "thema": "Musik",
+    "quelle": "Dolmetsch Online Musiklexikon"
+  },
+  {
+    "id": "local-86",
+    "frage": "Wer schrieb die Oper „Die Zauberflöte“?",
+    "antworten": [
+      "Wolfgang Amadeus Mozart",
+      "Richard Wagner",
+      "Giuseppe Verdi",
+      "Georges Bizet"
+    ],
+    "richtig": 0,
+    "erklaerung": "Mozart komponierte „Die Zauberflöte“ nach einem Libretto von Emanuel Schikaneder. Die Uraufführung fand 1791 in Wien statt.",
+    "schwierigkeit": "mittel",
+    "thema": "Musik",
+    "quelle": "Mozarteum"
+  },
+  {
+    "id": "local-87",
+    "frage": "Wie viele Linien hat ein übliches Notensystem?",
+    "antworten": [
+      "Fünf",
+      "Vier",
+      "Sechs",
+      "Sieben"
+    ],
+    "richtig": 0,
+    "erklaerung": "Das in der westlichen Musiknotation übliche Notensystem besteht aus fünf parallelen Linien. Noten stehen auf den Linien oder in den Zwischenräumen.",
+    "schwierigkeit": "leicht",
+    "thema": "Musik",
+    "quelle": "Encyclopaedia Britannica"
+  },
+  {
+    "id": "local-88",
+    "frage": "Welches Instrument besitzt typischerweise sechs Saiten?",
+    "antworten": [
+      "Gitarre",
+      "Trompete",
+      "Klarinette",
+      "Xylophon"
+    ],
+    "richtig": 0,
+    "erklaerung": "Die Standardgitarre besitzt sechs Saiten, die meist E–A–d–g–h–e gestimmt sind.",
+    "schwierigkeit": "mittel",
+    "thema": "Musik",
+    "quelle": "Musikinstrumenten-Museum Berlin"
+  },
+  {
+    "id": "local-89",
+    "frage": "Welche Epoche folgte in der Musikgeschichte auf den Barock?",
+    "antworten": [
+      "Klassik",
+      "Renaissance",
+      "Romantik",
+      "Moderne"
+    ],
+    "richtig": 0,
+    "erklaerung": "Auf den Barock folgte im 18. Jahrhundert die Wiener Klassik. Zu ihren prägenden Komponisten zählen Haydn, Mozart und Beethoven.",
+    "schwierigkeit": "mittel",
+    "thema": "Musik",
+    "quelle": "Encyclopaedia Britannica"
+  },
+  {
+    "id": "local-90",
+    "frage": "Was ist ein Duett?",
+    "antworten": [
+      "Stück für zwei Ausführende",
+      "Stück ohne Gesang",
+      "Stück für vier Ausführende",
+      "Reines Schlagzeugstück"
+    ],
+    "richtig": 0,
+    "erklaerung": "Ein Duett ist für zwei solistische Stimmen oder Instrumente angelegt. Beide Ausführenden übernehmen eigenständige musikalische Partien.",
+    "schwierigkeit": "schwer",
+    "thema": "Musik",
+    "quelle": "Duden"
+  }
+]
